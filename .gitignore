@@ -1,0 +1,26 @@
+# secrets / credentials
+.env
+.env.*
+!.env.example
+**/application_default_credentials.json
+*-key.json
+*.pem
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.hypothesis/
+# node
+node_modules/
+dist/
+frontend/static/
+backend/static/
+# evidence audio
+spikes/fixtures/*.wav
+evidence/*.wav
+.DS_Store
+frontend/test-results/
+frontend/playwright-report/
+dist/
+frontend/*.tsbuildinfo

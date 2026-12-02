@@ -1,0 +1,10 @@
+{
+  "name": "FieldVoice",
+  "short_name": "FieldVoice",
+  "description": "Voice-first delivery updates with explicit human approval",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "icons": []
+}

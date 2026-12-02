@@ -1,0 +1,13 @@
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.hypothesis
+backend/static
+frontend/dist
+evidence
+spikes
+.git
+**/*.wav
+**/.env
+**/application_default_credentials.json

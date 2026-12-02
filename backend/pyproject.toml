@@ -1,0 +1,28 @@
+[project]
+name = "fieldvoice-backend"
+version = "0.1.0"
+description = "FieldVoice voice-first delivery workflow backend (FastAPI + Google ADK)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.133,<1",
+  "uvicorn[standard]>=0.38",
+  "pydantic==2.*",
+  "google-adk==2.15.1",
+  "google-cloud-firestore==2.*",
+  "firebase-admin==7.*",
+  "google-api-python-client==2.*",
+  "google-auth==2.*",
+  "requests==2.*",
+  "google-cloud-tasks==2.*",
+]
+
+[dependency-groups]
+dev = ["pytest==8.*", "pytest-asyncio==1.*", "hypothesis==6.*", "httpx>=0.28", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = ["cloud: opt-in real cloud tests (FV_CLOUD_TESTS=1)"]
+
+[tool.ruff]
+line-length = 120
